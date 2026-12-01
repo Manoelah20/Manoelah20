@@ -31,7 +31,7 @@ Uno execução técnica, testes automatizados e boas práticas de arquitetura à
 
 ## 🚀 Projetos em destaque
 
-### 📄 DocQuery
+### 📄 Qdoc
 Aplicação de consulta inteligente a documentos utilizando arquitetura **RAG (Retrieval-Augmented Generation)** e busca vetorial para extrair respostas contextualizadas a partir de arquivos.
 
 **Python • FastAPI • React • TypeScript • PostgreSQL/Supabase • LLMs**
