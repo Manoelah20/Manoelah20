@@ -1,47 +1,45 @@
-# Olá, eu sou Manoela 👋
+# Olá, eu sou Manoela Harrison 👋
 
-### Front-End Developer | React • TypeScript • Next.js
+### Front-End & Full-Stack Developer | React • Next.js • TypeScript • Python/FastAPI | IA Aplicada
 
-Desenvolvedora Front-End focada na construção de interfaces modernas, responsivas, acessíveis e centradas na experiência do usuário.
+Desenvolvedora Front-End e Full-Stack focada na construção de interfaces modernas, responsivas e acessíveis (**WCAG/A11Y**), além de APIs robustas e soluções baseadas em **Inteligência Artificial (LLMs e RAG)**.
 
-Minha experiência combina desenvolvimento de aplicações web, consumo de APIs, componentização, boas práticas de código e atenção à acessibilidade.
+Uno execução técnica, testes automatizados e boas práticas de arquitetura à visão estratégica de mais de uma década de experiência em gestão de operações e liderança — transformando problemas reais em produtos previsíveis e centrados no usuário.
 
 ---
 
 ## 💻 Tecnologias
 
-### Front-End
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
+### Front-End & Mobile
+- React • Next.js (App Router) • React Native
+- TypeScript • JavaScript (ES6+)
+- HTML5 • CSS3 • Tailwind CSS
+- Acessibilidade Web (WCAG / A11Y) • Responsive Design
 
-### Desenvolvimento & Qualidade
-- APIs REST
-- Axios / Fetch
-- Git & GitHub
-- Jest / React Testing Library
-- Vitest
-- Responsive Design
-- Accessibility (A11Y / WCAG)
+### Back-End, Dados & IA
+- Python • FastAPI
+- Node.js • Express • Socket.io
+- PostgreSQL • Supabase • Firebase
+- APIs REST • Arquitetura RAG • Busca Vetorial • Integração com LLMs
 
-### Ferramentas
-- Vite
-- Docker
-- Vercel
-- VS Code
+### Qualidade & Ferramentas
+- Jest • React Testing Library • Vitest
+- Git • GitHub • GitLab
+- Vite • TurboRepo • Docker • Vercel
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 🌤️ SkyCast
-Aplicação de previsão do tempo com consumo de API meteorológica, geolocalização e previsão de 5 dias.
+### 📄 DocQuery
+Aplicação de consulta inteligente a documentos utilizando arquitetura **RAG (Retrieval-Augmented Generation)** e busca vetorial para extrair respostas contextualizadas a partir de arquivos.
 
-**React • TypeScript • Axios • Vite • APIs REST**
+**Python • FastAPI • React • TypeScript • PostgreSQL/Supabase • LLMs**
+
+### 🤖 AutoAtende
+Plataforma de automação de atendimento inteligente baseada em modelos de linguagem, projetada para agilizar triagens e estruturar fluxos conversacionais.
+
+**Python/FastAPI • Node.js • React • TypeScript • Tailwind CSS**
 
 ### 📦 FinderBox
 Aplicação multiplataforma desenvolvida com arquitetura monorepo, compartilhando recursos entre Web e Mobile.
@@ -49,28 +47,29 @@ Aplicação multiplataforma desenvolvida com arquitetura monorepo, compartilhand
 **React • TypeScript • React Native • Firebase • TurboRepo**
 
 ### 📋 TaskFlowPro
-Aplicação de gerenciamento de tarefas com foco em organização, produtividade e colaboração.
+Sistema de gerenciamento de tarefas inspirado na metodologia Kanban, com atualização em tempo real e foco em produtividade e colaboração.
 
 **React • TypeScript • Node.js • Express • Socket.io**
 
+### 🌤️ SkyCast
+Aplicação de previsão do tempo com consumo de API meteorológica, geolocalização e previsão estendida de 5 dias.
+
+**React • TypeScript • Axios • Vite • APIs REST**
+
 ---
 
-## 🎯 Atualmente
+## 🎯 Foco atual
 
-Aprimorando meus conhecimentos em:
-
-- React e TypeScript
-- Next.js
-- Testes automatizados
-- Acessibilidade e WCAG
-- Arquitetura Front-End
-- APIs e integração de serviços
+- Arquitetura Front-End e aplicações Full-Stack escaláveis
+- Desenvolvimento de soluções práticas com IA Generativa, RAG e automações
+- Testes automatizados e qualidade de código
+- Acessibilidade digital (WCAG) e performance web
 
 ---
 
 ## 📫 Onde me encontrar
 
-- 💼 [LinkedIn](https://www.linkedin/in/manoelaharrison)
+- 💼 [LinkedIn](https://linkedin.com/in/manoelaharrison)
 - 🌐 [Portfólio](portfolio26-mhtech.vercel.app)
 
 ---
